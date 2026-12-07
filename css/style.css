@@ -1973,3 +1973,17 @@ table tr:nth-child(even) {
         display: flex; /* Show in mobile nav menu drawer */
     }
 }
+
+/* Latest release details (filled from /updates/android.json) */
+.download-release {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+.download-release[hidden] { display: none; }
+.download-release-meta { margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--text-secondary); }
+.download-release h4 { margin: 0 0 0.4rem; font-size: 1rem; }
+.download-release ul { margin: 0 0 0.75rem; padding-left: 1.2rem; color: var(--text-secondary); }
+.download-release li { margin-bottom: 0.25rem; }
+.download-notice { margin: 0; font-size: 0.88rem; color: var(--primary); }

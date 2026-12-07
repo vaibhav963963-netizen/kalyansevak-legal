@@ -1,0 +1,8 @@
+# The app and this site read the update manifest; it must never be served stale.
+/updates/*
+  Cache-Control: no-cache, no-store, must-revalidate
+  Access-Control-Allow-Origin: *
+
+# Stable download link; always re-resolve to the current release.
+/downloads/*
+  Cache-Control: no-cache

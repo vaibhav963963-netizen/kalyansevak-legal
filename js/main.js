@@ -17,7 +17,7 @@ const translations = {
         "hero-badge": "<i class='fa-solid fa-dharmachakra'></i> Authentic Vedic Astrology",
         "hero-title": "Discover Your Cosmic Path with Accurate Astrological Insights",
         "hero-desc": "Calculate detailed birth charts (Kundli), analyze planetary positions, match compatibilities, and get direct consultations from India's top verified astrologers securely.",
-        "hero-btn-download": "<i class='fa-solid fa-download'></i> Download APK (v1.0.0)",
+        "hero-btn-download": "<i class='fa-solid fa-download'></i> Download APK",
         "hero-btn-features": "View App Features",
         
         // Features Section Headers
@@ -70,11 +70,14 @@ const translations = {
         "meta-size-label": "File Size",
         "meta-size-val": "97.8 MB",
         "meta-min-label": "Min OS",
-        "meta-min-val": "Android 8.0 (SDK 26)",
+        "meta-min-val": "Android 7.0 (SDK 24)",
         "meta-target-label": "Target OS",
-        "meta-target-val": "Android 14 (SDK 34)",
+        "meta-target-val": "Android 16 (SDK 36)",
         "down-btn-apk": "<i class='fa-solid fa-download'></i> Download APK File",
         "down-btn-play": "<i class='fa-brands fa-google-play'></i> Coming Soon on Play Store",
+        "down-released": "Released",
+        "down-whats-new": "What's new",
+        "down-reinstall-note": "Using the older KalyanSevak app? Install this new version once, sign in again, then uninstall the old app. Future updates arrive inside the app.",
         
         // Installation Guide
         "guide-title": "Installation Guide",
@@ -84,7 +87,7 @@ const translations = {
         "step-2-title": "Allow Install",
         "step-2-desc": "If prompted by your browser, toggle \"Allow Installation from Unknown Sources\" in device settings.",
         "step-3-title": "Run Installer",
-        "step-3-desc": "Open your downloads directory and click on `app-release.apk` to initiate the system installer.",
+        "step-3-desc": "Open your downloads folder and tap the KalyanSevak Jyotish APK to start the Android installer.",
         "step-4-title": "Open App",
         "step-4-desc": "Launch the app from your home screen, select your language, and create your first astrology chart!",
         
@@ -92,13 +95,13 @@ const translations = {
         "faq-title": "Frequently Asked Questions",
         "faq-desc": "Quick answers to common questions about installing the app, payment safety, and consulting astrologers.",
         "faq-1-q": "How do I install the APK manually?",
-        "faq-1-a": "To install the APK: 1) Download the file `app-release.apk` from this site. 2) Tap the completed download in your notifications. 3) If prompted by your device's security, enable the \"Install Unknown Apps\" permission for your browser. 4) Tap \"Install\" to complete the setup.",
+        "faq-1-a": "To install the APK: 1) Download the KalyanSevak Jyotish APK from this site. 2) Tap the completed download in your notifications. 3) If prompted by your device's security, enable the \"Install Unknown Apps\" permission for your browser. 4) Tap \"Install\" to complete the setup.",
         "faq-2-q": "Is my payment transaction secure?",
         "faq-2-a": "Yes, 100% secure. We partner with Cashfree Payments, a leading PCI-DSS Level 1 compliant gateway. Card credentials or banking passwords are never processed or saved on our servers, ensuring absolute security for every purchase.",
         "faq-3-q": "How can I contact the customer support team?",
         "faq-3-a": "You can contact our support desk directly by sending an email to vishwtejkulkarni@gmail.com. If you are inside the app, you can submit a support ticket via Settings &rarr; Support &rarr; Contact Us.",
         "faq-4-q": "How do I update the application?",
-        "faq-4-a": "When a new version is released, we will publish the updated APK here. You can download the latest version and run the installer; it will overwrite the existing application while preserving all your profile data and transaction history.",
+        "faq-4-a": "You only download the app from this website once. When a new version is released, the app tells you and updates itself: tap Update, and Android asks you to confirm the install. Your data stays in place. Every update is checked for integrity and must be signed by KalyanSevak before it can be installed.",
         "faq-5-q": "Can I download the app from the Google Play Store?",
         "faq-5-a": "We are currently undergoing Google's mandatory Play Store pre-release testing cycles. Once approved, the download link for the Google Play listing will go live here. Until then, you can safely use the APK version.",
         
@@ -166,7 +169,7 @@ const translations = {
         "hero-badge": "<i class='fa-solid fa-dharmachakra'></i> प्रामाणिक वैदिक ज्योतिष",
         "hero-title": "सटीक ज्योतिषीय मार्गदर्शन से जानें अपने जीवन का सही मार्ग",
         "hero-desc": "अपनी विस्तृत जन्म कुंडली बनाएं, ग्रहों की स्थिति का सटीक विश्लेषण करें, विवाह और संबंधों के लिए गुण मिलान करें, और भारत के शीर्ष प्रमाणित ज्योतिषियों से सुरक्षित मार्गदर्शन प्राप्त करें।",
-        "hero-btn-download": "<i class='fa-solid fa-download'></i> APK डाउनलोड करें (v1.0.0)",
+        "hero-btn-download": "<i class='fa-solid fa-download'></i> APK डाउनलोड करें",
         "hero-btn-features": "विशेषताएं देखें",
         
         // Features Section Headers
@@ -219,11 +222,14 @@ const translations = {
         "meta-size-label": "फ़ाइल का आकार",
         "meta-size-val": "97.8 MB",
         "meta-min-label": "न्यूनतम एंड्रॉइड",
-        "meta-min-val": "एंड्रॉइड 8.0 (SDK 26)",
+        "meta-min-val": "एंड्रॉइड 7.0 (SDK 24)",
         "meta-target-label": "लक्षित एंड्रॉइड",
-        "meta-target-val": "एंड्रॉइड 14 (SDK 34)",
+        "meta-target-val": "एंड्रॉइड 16 (SDK 36)",
         "down-btn-apk": "<i class='fa-solid fa-download'></i> APK फ़ाइल डाउनलोड करें",
         "down-btn-play": "<i class='fa-brands fa-google-play'></i> प्ले स्टोर पर जल्द आ रहा है",
+        "down-released": "जारी",
+        "down-whats-new": "नया क्या है",
+        "down-reinstall-note": "पुराना KalyanSevak ऐप उपयोग कर रहे हैं? यह नया संस्करण एक बार इंस्टॉल करें, फिर से लॉग इन करें और पुराना ऐप अनइंस्टॉल करें। आगे के अपडेट ऐप के अंदर ही मिलेंगे।",
         
         // Installation Guide
         "guide-title": "इन्स्टॉलेशन मार्गदर्शिका",
@@ -233,7 +239,7 @@ const translations = {
         "step-2-title": "अनुमति दें (Allow)",
         "step-2-desc": "यदि ब्राउज़र सुरक्षा चेतावनी दिखाता है, तो मोबाइल सेटिंग में जाकर \"Unknown Sources से ऐप इंस्टॉल करें\" को अनुमति दें।",
         "step-3-title": "इंस्टॉलर चलाएं",
-        "step-3-desc": "डाउनलोड फोल्डर में जाकर `app-release.apk` फ़ाइल पर क्लिक करें और सिस्टम द्वारा पूछे जाने पर 'इंस्टॉल' चुनें।",
+        "step-3-desc": "डाउनलोड फोल्डर में KalyanSevak Jyotish APK पर टैप करें और सिस्टम द्वारा पूछे जाने पर 'इंस्टॉल' चुनें।",
         "step-4-title": "ऐप का उपयोग करें",
         "step-4-desc": "ऐप खोलें, अपनी पसंदीदा भाषा चुनें और तुरंत अपनी पहली कुंडली या ज्योतिषीय रिपोर्ट तैयार करें!",
         
@@ -241,13 +247,13 @@ const translations = {
         "faq-title": "अक्सर पूछे जाने वाले प्रश्न",
         "faq-desc": "ऐप को इंस्टॉल करने, भुगतान सुरक्षा और ज्योतिषीय परामर्श से जुड़े सामान्य प्रश्नों के त्वरित उत्तर।",
         "faq-1-q": "मैं मैन्युअल रूप से एपीके (APK) कैसे इंस्टॉल करूं?",
-        "faq-1-a": "एपीके इंस्टॉल करने के लिए: १) इस वेबसाइट से `app-release.apk` फ़ाइल डाउनलोड करें। २) डाउनलोड समाप्त होने पर नोटिफिकेशन पर टैप करें। ३) यदि सुरक्षा चेतावनी दिखाई दे, तो सेटिंग्स में जाकर अपने ब्राउज़र को 'अज्ञात स्रोत से ऐप इंस्टॉल करें' की अनुमति दें। ४) 'इंस्टॉल' पर टैप करके प्रक्रिया पूरी करें।",
+        "faq-1-a": "एपीके इंस्टॉल करने के लिए: १) इस वेबसाइट से KalyanSevak Jyotish APK डाउनलोड करें। २) डाउनलोड समाप्त होने पर नोटिफिकेशन पर टैप करें। ३) यदि सुरक्षा चेतावनी दिखाई दे, तो सेटिंग्स में जाकर अपने ब्राउज़र को 'अज्ञात स्रोत से ऐप इंस्टॉल करें' की अनुमति दें। ४) 'इंस्टॉल' पर टैप करके प्रक्रिया पूरी करें।",
         "faq-2-q": "क्या मेरा ऑनलाइन भुगतान सुरक्षित है?",
         "faq-2-a": "हाँ, पूरी तरह सुरक्षित है। हम भारत के अग्रणी और पीसीआई-डीएसएस लेवल 1 प्रमाणित गेटवे 'कैशफ्री पेमेंट्स' का उपयोग करते हैं। आपके कार्ड की संवेदनशील जानकारी हमारे सर्वर तक कभी नहीं पहुँचती, जिससे आपका लेनदेन सुरक्षित रहता है।",
         "faq-3-q": "मैं ग्राहक सहायता टीम से कैसे संपर्क करूं?",
         "faq-3-a": "आप सीधे हमारे सहायता ईमेल <a href='mailto:vishwtejkulkarni@gmail.com'>vishwtejkulkarni@gmail.com</a> पर लिखकर संपर्क कर सकते हैं। इसके अतिरिक्त, ऐप के भीतर सेटिंग्स &rarr; सपोर्ट &rarr; हमसे संपर्क करें विकल्प का उपयोग कर सकते हैं।",
         "faq-4-q": "मैं इस ऐप को अपडेट कैसे करूं?",
-        "faq-4-a": "जब भी ऐप का नया संस्करण जारी होगा, हम नया एपीके यहाँ उपलब्ध करा देंगे। आप बस नई फ़ाइल डाउनलोड करके इंस्टॉल कर सकते हैं, यह आपके पुराने डेटा को सुरक्षित रखते हुए ऐप को अपडेट कर देगा।",
+        "faq-4-a": "ऐप को इस वेबसाइट से केवल एक बार डाउनलोड करना होता है। नया संस्करण आने पर ऐप आपको बताएगा और स्वयं अपडेट होगा: 'अपडेट' पर टैप करें और Android इंस्टॉलेशन की पुष्टि मांगेगा। आपका डेटा सुरक्षित रहता है। हर अपडेट की प्रामाणिकता जांची जाती है और वह KalyanSevak द्वारा हस्ताक्षरित होना चाहिए।",
         "faq-5-q": "क्या यह ऐप गूगल प्ले स्टोर पर उपलब्ध है?",
         "faq-5-a": "हम वर्तमान में गूगल प्ले स्टोर के अनिवार्य आंतरिक परीक्षण चक्र (Internal Testing) से गुजर रहे हैं। स्वीकृति मिलते ही प्ले स्टोर का लिंक यहाँ लाइव कर दिया जाएगा। तब तक आप एपीके संस्करण का सुरक्षित उपयोग कर सकते हैं।",
         
@@ -315,7 +321,7 @@ const translations = {
         "hero-badge": "<i class='fa-solid fa-dharmachakra'></i> अस्सल वैदिक ज्योतिष",
         "hero-title": "अचूक ज्योतिषीय विश्लेषणाने शोधा तुमच्या यशाचा मार्ग",
         "hero-desc": "तुमची सविस्तर जन्मकुंडली बनवा, ग्रहांच्या स्थितीचे अचूक विश्लेषण करा, विवाह व नात्यांसाठी अचूक गुण मिलान करा, आणि भारतातील अग्रगण्य प्रमाणित ज्योतिषांकडून थेट सुरक्षित मार्गदर्शन मिळवा.",
-        "hero-btn-download": "<i class='fa-solid fa-download'></i> APK डाउनलोड करा (v1.0.0)",
+        "hero-btn-download": "<i class='fa-solid fa-download'></i> APK डाउनलोड करा",
         "hero-btn-features": "वैशिष्ट्ये पहा",
         
         // Features Section Headers
@@ -368,11 +374,14 @@ const translations = {
         "meta-size-label": "फाईल साईझ",
         "meta-size-val": "97.8 MB",
         "meta-min-label": "किमान एंड्रॉइड",
-        "meta-min-val": "एंड्रॉइड 8.0 (SDK 26)",
+        "meta-min-val": "एंड्रॉइड 7.0 (SDK 24)",
         "meta-target-label": "टार्गेट एंड्रॉइड",
-        "meta-target-val": "एंड्रॉइड 14 (SDK 34)",
+        "meta-target-val": "एंड्रॉइड 16 (SDK 36)",
         "down-btn-apk": "<i class='fa-solid fa-download'></i> APK फाईल डाउनलोड करा",
         "down-btn-play": "<i class='fa-brands fa-google-play'></i> प्ले स्टोअरवर लवकरच उपलब्ध",
+        "down-released": "प्रकाशित",
+        "down-whats-new": "नवीन काय आहे",
+        "down-reinstall-note": "जुने KalyanSevak ॲप वापरत आहात? ही नवीन आवृत्ती एकदा इन्स्टॉल करा, पुन्हा लॉग इन करा आणि जुने ॲप अनइन्स्टॉल करा. पुढील अपडेट ॲपमध्येच मिळतील.",
         
         // Installation Guide
         "guide-title": "इन्स्टॉलेशन मार्गदर्शक",
@@ -382,7 +391,7 @@ const translations = {
         "step-2-title": "परवानगी द्या (Allow)",
         "step-2-desc": "इन्स्टॉलेशन करताना सुरक्षा चेतावणी आल्यास, फोनच्या सेटिंगमध्ये जाऊन \"Unknown Sources मधून ॲप इन्स्टॉल करा\" पर्याय चालू करा.",
         "step-3-title": "इन्स्टॉलर रन करा",
-        "step-3-desc": "डाउनलोड फोल्डरमधील `app-release.apk` फाईलवर क्लिक करा आणि सिस्टीमच्या सूचनेनुसार 'इन्स्टॉल' बटण दाबा.",
+        "step-3-desc": "डाउनलोड फोल्डरमधील KalyanSevak Jyotish APK वर टॅप करा आणि सिस्टीमच्या सूचनेनुसार 'इन्स्टॉल' बटण दाबा.",
         "step-4-title": "ॲप वापरा",
         "step-4-desc": "ॲप सुरू करा, तुमची आवडती भाषा निवडा आणि तुमची पहिली जन्मकुंडली व ज्योतिषीय रिपोर्ट त्वरित तयार करा!",
         
@@ -390,13 +399,13 @@ const translations = {
         "faq-title": "नेहमी विचारले जाणारे प्रश्न",
         "faq-desc": "ॲप इन्स्टॉल करणे, पेमेंट सुरक्षितता आणि तज्ज्ञ ज्योतिषांच्या सल्ल्याशी संबंधित सामान्य प्रश्नांची उत्तरे.",
         "faq-1-q": "मी एपीके (APK) मॅन्युअली कसे इन्स्टॉल करू?",
-        "faq-1-a": "एपीके इन्स्टॉल करण्यासाठी: १) या संकेतस्थळावरून `app-release.apk` फाईल डाउनलोड करा. २) डाउनलोड पूर्ण झाल्यावर नोटिफिकेशनवर क्लिक करा. ३) मोबाईलच्या सुरक्षेसाठी विचारल्यास, सेटिंगमध्ये जाऊन ब्राउझरला 'अज्ञात ॲप्स इन्स्टॉल करण्याची' परवानगी द्या. ४) 'इन्स्टॉल' बटणावर क्लिक करून प्रक्रिया पूर्ण करा.",
+        "faq-1-a": "एपीके इन्स्टॉल करण्यासाठी: १) या संकेतस्थळावरून KalyanSevak Jyotish APK डाउनलोड करा. २) डाउनलोड पूर्ण झाल्यावर नोटिफिकेशनवर क्लिक करा. ३) मोबाईलच्या सुरक्षेसाठी विचारल्यास, सेटिंगमध्ये जाऊन ब्राउझरला 'अज्ञात ॲप्स इन्स्टॉल करण्याची' परवानगी द्या. ४) 'इन्स्टॉल' बटणावर क्लिक करून प्रक्रिया पूर्ण करा.",
         "faq-2-q": "माझा ऑनलाइन पेमेंट व्यवहार सुरक्षित आहे का?",
         "faq-2-a": "होय, १००% सुरक्षित आहे. आम्ही भारतातील अत्यंत विश्वासार्ह आणि पीसीआय-डीएसएस (PCI-DSS) प्रमाणित 'कॅशफ्री पेमेंट्स' गेटवेचा वापर करतो. तुमची कार्ड किंवा बँक खात्याची गुपिते आमच्या सर्व्हरवर कधीही संचयित होत नाहीत.",
         "faq-3-q": "मी ग्राहक सेवा टीमशी कसा संपर्क साधू?",
         "faq-3-a": "तुम्ही थेट आमच्या ईमेल आयडीवर संपर्क साधू शकता: <a href='mailto:vishwtejkulkarni@gmail.com'>vishwtejkulkarni@gmail.com</a>. किंवा ॲपमधील सेटिंग्ज &rarr; सपोर्ट &rarr; आमच्याशी संपर्क साधा या पर्यायाद्वारे तक्रार नोंदवू शकता.",
         "faq-4-q": "मी ॲप अपडेट कसे करू?",
-        "faq-4-a": "ॲपची नवीन आवृत्ती आल्यावर, आम्ही नवीन एपीके येथे उपलब्ध करून देऊ. नवीन फाईल डाउनलोड करून इन्स्टॉल केल्यावर तुमचा जुना डेटा न गमावता ॲप अपडेट होईल.",
+        "faq-4-a": "ॲप या संकेतस्थळावरून फक्त एकदाच डाउनलोड करायचे आहे. नवीन आवृत्ती आल्यावर ॲप तुम्हाला सांगेल आणि स्वतः अपडेट होईल: 'अपडेट' वर टॅप करा आणि Android इन्स्टॉलेशनची पुष्टी विचारेल. तुमचा डेटा सुरक्षित राहतो. प्रत्येक अपडेटची सत्यता तपासली जाते आणि ते KalyanSevak ने स्वाक्षरी केलेले असणे आवश्यक आहे.",
         "faq-5-q": "हे ॲप गुगल प्ले स्टोअरवर का उपलब्ध नाही?",
         "faq-5-a": "आम्ही सध्या गुगल प्ले स्टोअरच्या अनिवार्य पूर्व-प्रकाशन चाचणी (Internal Testing) टप्प्यात आहोत. गुगलची मंजुरी मिळताच प्ले स्टोअर लिंक येथे लाइव्ह केली जाईल. तोपर्यंत तुम्ही एपीके आवृत्तीचा निर्धोक वापर करू शकता.",
         
@@ -862,7 +871,50 @@ document.addEventListener('DOMContentLoaded', () => {
                 el.innerHTML = translations[lang][translationKey];
             }
         });
+
+        renderAppRelease(lang);
     }
+
+    // ── Latest app release, read from the same manifest the app's updater uses ──
+    // If the manifest cannot be loaded, the static text and the /downloads/latest.apk
+    // links keep working unchanged.
+    let appRelease = null;
+
+    function renderAppRelease(lang) {
+        if (!appRelease) return;
+        const m = appRelease;
+        const badge = document.getElementById('appVersionBadge');
+        if (badge) badge.textContent = `v${m.version} (Android)`;
+        const size = document.getElementById('appSizeValue');
+        if (size) size.textContent = `${(m.fileSize / (1024 * 1024)).toFixed(1)} MB`;
+
+        const info = document.getElementById('appReleaseInfo');
+        if (!info) return;
+        const dateEl = document.getElementById('appReleaseDate');
+        if (dateEl && m.publishedAt) {
+            const locale = { en: 'en-IN', hi: 'hi-IN', mr: 'mr-IN' }[lang] || 'en-IN';
+            dateEl.textContent = new Date(m.publishedAt).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' });
+        }
+        const list = document.getElementById('appReleaseNotes');
+        const notes = (m.releaseNotes && (m.releaseNotes[lang] && m.releaseNotes[lang].length ? m.releaseNotes[lang] : m.releaseNotes.en)) || [];
+        if (list) {
+            list.replaceChildren(...notes.map(n => {
+                const li = document.createElement('li');
+                li.textContent = n; // text only: manifest content is never inserted as HTML
+                return li;
+            }));
+        }
+        info.hidden = false;
+    }
+
+    fetch(`/updates/android.json?t=${Date.now()}`, { cache: 'no-store' })
+        .then(res => (res.ok ? res.json() : null))
+        .then(m => {
+            if (!m || typeof m.version !== 'string' || !Number.isInteger(m.fileSize)) return;
+            appRelease = m;
+            renderAppRelease(htmlElement.getAttribute('lang') || 'en');
+        })
+        .catch(() => {});
     
     // Check saved language or default to system language
     const savedLang = localStorage.getItem('lang');
