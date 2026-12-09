@@ -1,28 +1,31 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.vaibhav963sorganization.kalyansevakjyotishapp",
-  "version": "2.0.2",
-  "versionCode": 102,
-  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.2/KalyanSevakJyotish-v2.0.2.apk",
-  "apkFileName": "KalyanSevakJyotish-v2.0.2.apk",
-  "sha256": "a6483e559900b9c2a0c3ceac68b0ab3d19431bfd3e6503286462896109ee8177",
-  "fileSize": 113866317,
+  "version": "2.0.3",
+  "versionCode": 103,
+  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.3/KalyanSevakJyotish-v2.0.3.apk",
+  "apkFileName": "KalyanSevakJyotish-v2.0.3.apk",
+  "sha256": "7d981d89824c3a33593ea3b1828da10feb509d3cbef96e96208f627f7c13fcc1",
+  "fileSize": 113866533,
   "certSha256": "fc6a1bf91be2c706ba5749c055b9370cbf20979ac6fd67f72034c5b25487d481",
-  "mandatory": false,
+  "mandatory": true,
   "minimumSupportedVersionCode": 0,
   "releaseNotes": {
     "en": [
-      "New: Shubh Muhurat Calendar – monthly, yearly and upcoming auspicious dates in IST",
-      "Works offline with the last saved calendar"
+      "Important update: please install to keep using the app",
+      "New: Shubh Muhurat Calendar",
+      "Update reminders for all users and admins"
     ],
     "hi": [
-      "नया: शुभ मुहूर्त कैलेंडर – मासिक, वार्षिक और आगामी शुभ तिथियाँ (IST)",
-      "अंतिम सहेजा कैलेंडर ऑफ़लाइन भी उपलब्ध"
+      "महत्वपूर्ण अपडेट: ऐप का उपयोग जारी रखने के लिए कृपया इंस्टॉल करें",
+      "नया: शुभ मुहूर्त कैलेंडर",
+      "सभी उपयोगकर्ताओं और एडमिन के लिए अपडेट सूचना"
     ],
     "mr": [
-      "नवीन: शुभ मुहूर्त दिनदर्शिका – मासिक, वार्षिक आणि आगामी शुभ तारखा (IST)",
-      "शेवटची जतन केलेली दिनदर्शिका ऑफलाइनही उपलब्ध"
+      "महत्त्वाचे अपडेट: ॲप वापरणे सुरू ठेवण्यासाठी कृपया इंस्टॉल करा",
+      "नवीन: शुभ मुहूर्त दिनदर्शिका",
+      "सर्व वापरकर्ते आणि ॲडमिनसाठी अपडेट सूचना"
     ]
   },
-  "publishedAt": "2026-12-09T10:27:40.272Z"
+  "publishedAt": "2026-12-09T12:51:42.516Z"
 }
