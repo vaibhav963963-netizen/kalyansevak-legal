@@ -1,22 +1,19 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.vaibhav963sorganization.kalyansevakjyotishapp",
-  "version": "2.0.0",
-  "versionCode": 100,
-  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.0/KalyanSevakJyotish-v2.0.0.apk",
-  "apkFileName": "KalyanSevakJyotish-v2.0.0.apk",
-  "sha256": "5fbfe3102edd73264867d31d3e84ec73305cb9d84a9949dcae660ddefc6eb329",
-  "fileSize": 113727049,
+  "version": "2.0.1",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.1/KalyanSevakJyotish-v2.0.1.apk",
+  "apkFileName": "KalyanSevakJyotish-v2.0.1.apk",
+  "sha256": "df96830e2aacb591b9518586e876819019b547c88bef191185a60d9c4ada3b5a",
+  "fileSize": 113727081,
   "certSha256": "fc6a1bf91be2c706ba5749c055b9370cbf20979ac6fd67f72034c5b25487d481",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
   "releaseNotes": {
     "en": [
-      "Automatic in-app updates: future versions install from inside the app",
-      "App version and update check in the Profile tab",
-      "Update notifications when a new version is available",
-      "Every update is checksum- and signature-verified before installing"
+      "Faster home screen: the dashboard opens instantly"
     ]
   },
-  "publishedAt": "2026-12-07T10:01:33.192Z"
+  "publishedAt": "2026-12-09T06:27:10.670Z"
 }
