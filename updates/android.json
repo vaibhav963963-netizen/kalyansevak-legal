@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.vaibhav963sorganization.kalyansevakjyotishapp",
-  "version": "2.0.3",
-  "versionCode": 103,
-  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.3/KalyanSevakJyotish-v2.0.3.apk",
-  "apkFileName": "KalyanSevakJyotish-v2.0.3.apk",
-  "sha256": "7d981d89824c3a33593ea3b1828da10feb509d3cbef96e96208f627f7c13fcc1",
-  "fileSize": 113866533,
+  "version": "2.0.4",
+  "versionCode": 104,
+  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.4/KalyanSevakJyotish-v2.0.4.apk",
+  "apkFileName": "KalyanSevakJyotish-v2.0.4.apk",
+  "sha256": "b1e288ed05df7881c7e9b4938329b9819e3801b3349352fe3ea621cfb5382e79",
+  "fileSize": 113870777,
   "certSha256": "fc6a1bf91be2c706ba5749c055b9370cbf20979ac6fd67f72034c5b25487d481",
   "mandatory": true,
   "minimumSupportedVersionCode": 0,
   "releaseNotes": {
     "en": [
-      "Important update: please install to keep using the app",
-      "New: Shubh Muhurat Calendar",
-      "Update reminders for all users and admins"
+      "Biodata PDF: all Patrika details now appear correctly",
+      "View your complete biodata in order details",
+      "Biodata PDF now fits on one page"
     ],
     "hi": [
-      "महत्वपूर्ण अपडेट: ऐप का उपयोग जारी रखने के लिए कृपया इंस्टॉल करें",
-      "नया: शुभ मुहूर्त कैलेंडर",
-      "सभी उपयोगकर्ताओं और एडमिन के लिए अपडेट सूचना"
+      "बायोडाटा PDF: पत्रिका की सभी जानकारी अब सही दिखेगी",
+      "ऑर्डर विवरण में अपना पूरा बायोडाटा देखें",
+      "बायोडाटा PDF अब एक ही पृष्ठ पर"
     ],
     "mr": [
-      "महत्त्वाचे अपडेट: ॲप वापरणे सुरू ठेवण्यासाठी कृपया इंस्टॉल करा",
-      "नवीन: शुभ मुहूर्त दिनदर्शिका",
-      "सर्व वापरकर्ते आणि ॲडमिनसाठी अपडेट सूचना"
+      "बायोडाटा PDF: पत्रिकेची सर्व माहिती आता योग्य दिसेल",
+      "ऑर्डर तपशीलात तुमचा संपूर्ण बायोडाटा पहा",
+      "बायोडाटा PDF आता एकाच पानावर"
     ]
   },
-  "publishedAt": "2026-12-09T12:51:42.516Z"
+  "publishedAt": "2026-12-18T07:10:16.283Z"
 }
