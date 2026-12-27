@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.vaibhav963sorganization.kalyansevakjyotishapp",
-  "version": "2.0.4",
-  "versionCode": 104,
-  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.4/KalyanSevakJyotish-v2.0.4.apk",
-  "apkFileName": "KalyanSevakJyotish-v2.0.4.apk",
-  "sha256": "b1e288ed05df7881c7e9b4938329b9819e3801b3349352fe3ea621cfb5382e79",
-  "fileSize": 113870777,
+  "version": "2.0.5",
+  "versionCode": 105,
+  "apkUrl": "https://github.com/vaibhav963963-netizen/kalyansevak-legal/releases/download/v2.0.5/KalyanSevakJyotish-v2.0.5.apk",
+  "apkFileName": "KalyanSevakJyotish-v2.0.5.apk",
+  "sha256": "dab77670f07bd113b7d80ab2c5a946b0839f0681fe0d6f5f231b7cee3a24b707",
+  "fileSize": 113877089,
   "certSha256": "fc6a1bf91be2c706ba5749c055b9370cbf20979ac6fd67f72034c5b25487d481",
   "mandatory": true,
   "minimumSupportedVersionCode": 0,
   "releaseNotes": {
     "en": [
-      "Biodata PDF: all Patrika details now appear correctly",
-      "View your complete biodata in order details",
-      "Biodata PDF now fits on one page"
+      "Astrologer panel: birth time and the correct name now show properly",
+      "Astrologer panel: customer name and number on every order",
+      "Astrologer panel: ask the customer about an order on WhatsApp"
     ],
     "hi": [
-      "बायोडाटा PDF: पत्रिका की सभी जानकारी अब सही दिखेगी",
-      "ऑर्डर विवरण में अपना पूरा बायोडाटा देखें",
-      "बायोडाटा PDF अब एक ही पृष्ठ पर"
+      "ज्योतिषी पैनल: जन्म समय और सही नाम अब ठीक से दिखते हैं",
+      "ज्योतिषी पैनल: हर ऑर्डर पर ग्राहक का नाम और नंबर",
+      "ज्योतिषी पैनल: ऑर्डर के बारे में ग्राहक से WhatsApp पर पूछें"
     ],
     "mr": [
-      "बायोडाटा PDF: पत्रिकेची सर्व माहिती आता योग्य दिसेल",
-      "ऑर्डर तपशीलात तुमचा संपूर्ण बायोडाटा पहा",
-      "बायोडाटा PDF आता एकाच पानावर"
+      "ज्योतिषी पॅनेल: जन्म वेळ आणि योग्य नाव आता नीट दिसते",
+      "ज्योतिषी पॅनेल: प्रत्येक ऑर्डरवर ग्राहकाचे नाव आणि नंबर",
+      "ज्योतिषी पॅनेल: ऑर्डरबाबत ग्राहकाला WhatsApp वर विचारा"
     ]
   },
-  "publishedAt": "2026-12-18T07:10:16.283Z"
+  "publishedAt": "2026-12-27T15:50:51.284Z"
 }
